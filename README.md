@@ -219,6 +219,7 @@ Frontends and UIs to load & play your sounds.
 ### Guitar
 
 - [1j01/guitar](https://github.com/1j01/guitar) - drag over the strings to play
+- [Online Guitar Tuner](https://bestlatestapps.com/tools/guitar-tuner/) - chromatic tuner in the browser that listens through the microphone and shows whether a guitar, bass or ukulele string is flat or sharp.
 - [ronkot/ks-guitar](https://github.com/ronkot/ks-guitar) - play chords with keyboard keys, and strum with up/down keys
 - [vitaliy-bobrov/js-rocks](https://github.com/vitaliy-bobrov/js-rocks) - lots of nice electric guitar effects, amps, and cabinets
 
