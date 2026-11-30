@@ -132,6 +132,12 @@ High-quality recordings of instruments, nicely organised into separate files, in
 
 - ?
 
+### Sound effects
+
+General sound effects (UI, game, ambience) you can load into a web page or game:
+
+- [DailySounds](https://dailysounds.org/?ref=jsaudio) - free sound effects (UI clicks, game, ambience) as MP3, WAV or OGG, no account; usable in web games and apps under its [license](https://dailysounds.org/license)
+
 ## Sound creation
 
 Programmatically create notes, chords, intervals, effects, etc:
