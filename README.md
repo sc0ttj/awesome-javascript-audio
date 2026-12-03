@@ -103,6 +103,7 @@ Tutorials and teachers:
 - [Keystack](https://github.com/danielgamage/keystack) - A web-based circular visualizer for keyboards (circle of fifths).
 - [funklet](http://funklet.com/) - learn famous drum beats using an interactive sequencer
 - [scribbletune/johann](https://scribbletune.github.io/johann/) - Generate chord & scale charts to practice - for guitar, piano, and PC keyboard ([repo](https://github.com/scribbletune/johann))
+- [NoteGauge](https://notegauge.com/) - Browser-local Web Audio API vocal range test, chromatic strobe pitch detector, speaking voice Hz analyzer, and playable C2-C6 piano chart
 
 ## Sound assets
 
