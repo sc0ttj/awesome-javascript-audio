@@ -93,6 +93,7 @@ These are tools for managing MIDI instruments (hardware instruments/devices):
 - [google/audion](https://github.com/google/audion) - adds a new tab to Chrome DevTools with a node editor to view your AudioNodes 
 - [Pure Data](https://puredata.info/) - develop your own synths and patches
 - [Audio Browser Lab](https://github.com/aribradshaw/audio-browser-lab) - reproduce and diagnose browser audio playback, seeking, codec, and lifecycle bugs with shareable evidence
+- [Audio Visualizer Online & WebCodecs Starter](https://audiovisualizeronline.com/) - offline Web Audio API + Canvas 2D + WebCodecs visualizer studio and [MIT starter](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) for MP4, straight-alpha MOV, and SVG soundwaves
 
 ## Music theory
 
