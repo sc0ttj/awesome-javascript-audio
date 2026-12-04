@@ -239,6 +239,8 @@ Use (often) grid-based, stepped/looping sequencer UIs to generate beats, riffs, 
 
 - [efflux-tracker](https://github.com/igorski/efflux-tracker) - browser based music tracker ([here](https://www.igorski.nl/application/efflux/)) driving a modular synth environment with MIDI support
 - [web-drum-sequencer](https://github.com/stufreen/web-drum-sequencer) - A drum machine and sequencer built with the Web Audio API, React, and Redux
+-  [Rhythm Translator](https://github.com/GeralPink123/rhythm-translator) - Free, in-browser drum pattern translator: paste a pattern in one genre, get it back in another, with readable rules. Latin genres first.
+
 - [da-beat-sequencer](https://github.com/juniorheptachords/da-beat-sequencer) - lightweight MIDI and audio sequencer
 - [drum-sequencer](https://github.com/bweave/drum-sequencer) - lightweight sequencer, simple UI
 - [drum-machine](https://github.com/GK-Hynes/drum-machine) - simple sequencer, based on React
