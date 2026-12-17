@@ -170,6 +170,7 @@ These produce sounds which oscillate between two values on a low frequency, foll
 ### Sound effects/processing
 
 - [alemangui/pizzicato](https://github.com/alemangui/pizzicato) - excellent sound shaping effects, [nice demos](https://alemangui.github.io/pizzicato/) showing guitar sounds
+- [SpokesX Video Audio Loudness & LUFS Calculator (web app)](https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator) - browser-local ITU-R BS.1770-4 / EBU R128 integrated LUFS combiner, WCAG 1.4.7 20 dB speech-to-music ducking calculator, AAC/Opus true-peak clipping preflight, 6-platform loudness normalizer, and FFmpeg loudnorm/sidechaincompress command builder; free without an account or audio upload.
 - [wad](https://github.com/rserota/wad) - advanced processing/manipulating of sound files
 - [tuna](https://github.com/Theodeus/tuna) - an audio effects library for the Web Audio API
 - [scriptify/Chnl](https://github.com/scriptify/Chnl) - makes it easy to attach lots of effects to a single AudioNode of any kind
