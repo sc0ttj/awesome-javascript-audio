@@ -247,6 +247,7 @@ Use (often) grid-based, stepped/looping sequencer UIs to generate beats, riffs, 
 - [nicolas-van/sonant-x-live](https://github.com/nicolas-van/sonant-x-live) - piano keyboard, filters, synth, sequencer, uses [sonant-x](https://github.com/nicolas-van/sonant-x)
 - [andrefcasimiro/midikrew](https://github.com/andrefcasimiro/midikrew) - full-fledged music sequencer, built with React
 - [SpessaSynth](https://github.com/spessasus/SpessaSynth) - MIDI player with tracker, loads of settings
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - free browser-based 8-track Web Audio synthesizer, drum machine, and step sequencer groovebox with offline PWA support and no signup
 
 ### Synths
 
