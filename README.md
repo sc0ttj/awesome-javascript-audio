@@ -103,6 +103,7 @@ Tutorials and teachers:
 - [Keystack](https://github.com/danielgamage/keystack) - A web-based circular visualizer for keyboards (circle of fifths).
 - [funklet](http://funklet.com/) - learn famous drum beats using an interactive sequencer
 - [scribbletune/johann](https://scribbletune.github.io/johann/) - Generate chord & scale charts to practice - for guitar, piano, and PC keyboard ([repo](https://github.com/scribbletune/johann))
+- [Find Vocal Range (web app)](https://findvocalrange.com/) - browser-local vocal range test, real-time YIN pitch detector, interactive C2-C6 voice type chart, and A4=440Hz reference tone generator built with the Web Audio API; free with no account or audio upload.
 
 ## Sound assets
 
