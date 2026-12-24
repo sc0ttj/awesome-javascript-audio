@@ -132,6 +132,10 @@ High-quality recordings of instruments, nicely organised into separate files, in
 
 - ?
 
+### Sound effects
+
+- [Kelvarion Free Game Sounds](https://github.com/Kelvarion/free-game-sounds) - 30 game sound effects (UI, sci-fi, retro arcade) in WAV and OGG; free in commercial projects, not to be resold as a pack
+
 ## Sound creation
 
 Programmatically create notes, chords, intervals, effects, etc:
