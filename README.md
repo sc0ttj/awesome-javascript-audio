@@ -174,6 +174,7 @@ These produce sounds which oscillate between two values on a low frequency, foll
 - [tuna](https://github.com/Theodeus/tuna) - an audio effects library for the Web Audio API
 - [scriptify/Chnl](https://github.com/scriptify/Chnl) - makes it easy to attach lots of effects to a single AudioNode of any kind
 - [QuietTake Noise Remover (web app)](https://noiseremover.site/) - browser-local speech noise suppression with RNNoise WebAssembly, strength controls, original/cleaned playback and WAV export; free without an account or audio upload, with limits of 50 MB and five minutes.
+- [StayLocalKit Audio Noise Remover (web app)](https://staylocalkit.com/tools/audio-noise-remover) - browser-local STFT Wiener noise reduction, high-pass filter, 50/60 Hz hum removal, and noise gate with Before/After/Removed A/B playback and original sample-rate WAV export via Web Audio API; no account or file upload.
 
 ### Sound samplers:
 
