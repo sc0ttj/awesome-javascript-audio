@@ -221,6 +221,7 @@ Frontends and UIs to load & play your sounds.
 - [1j01/guitar](https://github.com/1j01/guitar) - drag over the strings to play
 - [ronkot/ks-guitar](https://github.com/ronkot/ks-guitar) - play chords with keyboard keys, and strum with up/down keys
 - [vitaliy-bobrov/js-rocks](https://github.com/vitaliy-bobrov/js-rocks) - lots of nice electric guitar effects, amps, and cabinets
+- [leofdezzz/calco](https://github.com/leofdezzz/calco) - separates a song's guitar in the browser and suggests a matching amp, cabinet and EQ
 
 ### Piano
 
